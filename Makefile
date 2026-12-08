@@ -18,7 +18,7 @@
 
 include scripts/base.mk
 
-E2E_CLI_VERSION ?= 56ac8befeb5f910f2dc9339e65d07cd18953f90e
+E2E_CLI_VERSION ?= 8bb8499880c9660311c501854c47452ce2ca6c00
 
 # Whether to skip docker build in E2E tests
 E2E_SKIP_BUILD ?= 0

@@ -61,7 +61,7 @@ jobs:
 
       - name: E2E tests
         if: steps.changes.outputs.src == 'true'
-        uses: apache/skywalking-infra-e2e@56ac8befeb5f910f2dc9339e65d07cd18953f90e
+        uses: apache/skywalking-infra-e2e@8bb8499880c9660311c501854c47452ce2ca6c00
         with:
           e2e-file: $GITHUB_WORKSPACE/test/e2e/e2e.yaml
 
